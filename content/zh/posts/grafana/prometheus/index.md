@@ -329,7 +329,7 @@ Prometheus 平均每个样本占用 2 字节。因此规划服务器容量时可
 
 要降低样本摄入速率，可以减少抓取的时序数量（更少的目标，或每个目标更少的序列），或者增大抓取间隔。不过，由于序列内部会压缩样本，减少序列数量通常更有效。
 
-## 指标类型
+## 指标类型 {#metric-types}
 
 Prometheus 定义了四种主要指标类型来表示不同形式的数据：
 
@@ -412,7 +412,7 @@ Prometheus 是一个可观测性工具（涵盖采集、存储和查询），它
 
 如果你对这个话题感兴趣，可以看看 Timescale 的 [Prometheus vs. OpenTelemetry Metrics: A Complete Guide](https://www.timescale.com/blog/prometheus-vs-opentelemetry-metrics-a-complete-guide/)。
 
-## Prometheus 服务器暴露的指标
+## Prometheus 服务器暴露的指标 {#metrics-exported-by-the-prometheus-server}
 
 目前我们唯一在监控的服务或系统就是 Prometheus 服务器自身。访问 Prometheus Web 服务器的 `/metrics` 路径（即 `prometheus.publicdomain.com`）即可获得可用指标的完整列表。在这个页面上：
 
