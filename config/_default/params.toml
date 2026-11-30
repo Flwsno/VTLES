@@ -108,10 +108,10 @@ fingerprintAlgorithm = "sha512"
 
 # -- Author --
 [author]
-  name = "Jaume Sabater"
+  name = "小钰大主宰"
   image = "img/avatar.png"
-  headline = "Ubi sapientas ibi libertas"
-  bio = "CTO and systems engineer"
+  headline = "智慧与无限探索"
+  bio = "建站工程师"
 
   [[author.links]]
     x-twitter = "https://x.com/flwsnocom"

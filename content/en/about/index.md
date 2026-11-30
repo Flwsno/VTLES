@@ -3,7 +3,7 @@ weight = 116
 title = "About me"
 date = 2024-08-11
 lastmod = 2026-01-15
-description = "About Jaume Sabater, the author of this blog"
+description = "About the author of this blog"
 +++
 
 I am a long-time systems engineer who got his first taste of Linux via [Debian GNU/Linux](https://www.debian.org) back in the mid 90s. I started as a software developer (front-end and back-end), but soon dwelled into Internet services operations through dedicated servers and, later, virtualisation.
