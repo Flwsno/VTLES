@@ -109,7 +109,7 @@ fingerprintAlgorithm = "sha512"
 # -- Author --
 [author]
   name = "Jaume Sabater"
-  image = "img/jsabater.jpg"
+  image = "img/avatar.png"
   headline = "Ubi sapientas ibi libertas"
   bio = "CTO and systems engineer"
 
