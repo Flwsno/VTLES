@@ -1,0 +1,21 @@
+# -- Site configuration --
+baseURL = "https://vtles.com/"
+title = "Calabruix"
+theme = "blowfish"
+
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+summaryLength = 30
+enableEmoji = true
+
+buildDrafts = false
+buildFuture = false
+
+[pagination]
+  pagerSize = 100
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[imaging]
+  anchor = "Center"

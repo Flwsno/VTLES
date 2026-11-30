@@ -1,0 +1,47 @@
+[[main]]
+  name = "Blog"
+  pageRef = "posts"
+  title = "The list of articles in this blog"
+  weight = 10
+
+[[main]]
+  name = "Categories"
+  pageRef = "categories"
+  title = "Categories"
+  weight = 20
+
+[[main]]
+  name = "Tags"
+  pageRef = "tags"
+  title = "Tags"
+  weight = 30
+
+[[main]]
+  name = "About"
+  pageRef = "about"
+  title = "About me"
+  weight = 40
+
+[[main]]
+  name = "Work"
+  pageRef = "work"
+  title = "Work with me"
+  weight = 50
+
+[[main]]
+  identifier = "linkedin"
+  pre = "linkedin"
+  url = "https://linkedin.com/in/jsabater/"
+  weight = 60
+
+[[main]]
+  identifier = "email"
+  pre = "email"
+  url = "mailto:hola@vtles.com"
+  weight = 70
+
+[[footer]]
+  name = "Privacy policy"
+  pageRef = "privacy"
+  title = "Privacy policy"
+  weight = 10

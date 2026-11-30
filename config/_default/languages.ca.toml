@@ -1,0 +1,10 @@
+locale = "ca"
+label = "Català"
+weight = 2
+title = "Calabruix"
+
+[params]
+  displayName = "CA"
+  isoCode = "ca"
+  rtl = false
+  dateFormat = "2 de January de 2006"
