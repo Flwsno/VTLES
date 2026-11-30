@@ -35,20 +35,16 @@ The site needs the **extended** edition of Hugo (0.146.0 or newer).
 
 ## Deployment
 
-The published site lives on the **`gh-pages`** branch (built output only); `main` holds the sources.
-GitHub Pages is configured to serve `gh-pages` at the root with the custom domain `vtles.com`.
+Deployment is fully automated and lives on a **single branch (`main`)** — there is no build
+branch and no compiled output committed anywhere.
 
-To publish an update:
+Pushing to `main` triggers `.github/workflows/hugo.yml`, which:
 
-```powershell
-./deploy.ps1                      # or: ./deploy.ps1 -Message "New article"
-```
+1. installs Hugo 0.170.1 (extended),
+2. builds the site with `hugo --gc --minify --baseURL "https://vtles.com/"`,
+3. publishes the result to GitHub Pages through the Pages deployment API.
 
-The script runs `hugo`, commits the result into the `gh-pages` branch and pushes it. Pages then
-goes live within a minute or two.
-
-Alternative: a GitHub Actions workflow could deploy the same build instead; it is intentionally
-not used here, so that publishing stays a local, explicit step.
+So the workflow to update the site is simply `git push`.
 
 ### DNS
 
