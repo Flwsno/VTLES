@@ -51,7 +51,7 @@ Some guests will also have a `net1` virtual network device with an <abbr title="
 
 All nodes will communicate through the `10.0.0.0/24` subnet. If you do not plan on using Docker, you may want to switch to the `172.16.0.0/24` subnet.
 
-![Cluster architecture](/posts/proxmox/pve/basic/introduction/cluster-architecture.svg)
+![Cluster architecture](https://calabruix.es/posts/proxmox/pve/basic/introduction/cluster-architecture.svg)
 
 We will use the static public IP address assigned to each dedicated server for administration purposes, e.g., SSH access.
 

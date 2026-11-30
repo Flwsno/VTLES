@@ -60,7 +60,7 @@ Loki is a modular system that contains [many components](https://grafana.com/doc
 | Bloom builder | x |  |  | x | Processes tasks created by the planner to build data structures |
 | Bloom gateway | x |  |  | x | Handles and serves chunks filtering requests using bloom filters |
 
-![Loki components](/posts/grafana/loki/loki-components.svg)
+![Loki components](https://calabruix.es/posts/grafana/loki/loki-components.svg)
 
 ## Installation
 
@@ -771,7 +771,7 @@ Slow‑query logging & stats will allow us to tune performance. They will be vis
 level=info ts=2025-05-12T14:50:02.123Z caller=frontend.go:XXX msg="slow query detected" query_duration=611.342ms method=GET path=/loki/api/v1/query_range params="..." headers="User-Agent=Grafana/X.X"
 ```
 
-![Querying Loki](/posts/grafana/loki/loki-querying.svg)
+![Querying Loki](https://calabruix.es/posts/grafana/loki/loki-querying.svg)
 
 ### Querier
 
@@ -984,7 +984,7 @@ Loki ingests logs by flowing them through a set of components, each with a speci
 9.  **Promtail**. A log shipper that reads logs from sources like files, `journald`, or syslog. It attaches labels (e.g., `job`, `host`, `app`) and sends the enriched logs to Loki’s distributor via HTTP or gRPC.
     
 
-![Ingesting logs](/posts/grafana/loki/loki-ingesting.svg)
+![Ingesting logs](https://calabruix.es/posts/grafana/loki/loki-ingesting.svg)
 
 ## Where does it store data
 

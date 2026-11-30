@@ -399,7 +399,7 @@ Prometheus defines four primary metric types to represent various forms of data:
 
 Each of these metrics provides valuable insights into Prometheus’s own performance and can be adapted for monitoring other services in a Prometheus-based monitoring system. Use the PromQL prompt in the Prometheus WebGUI to execute the above examples, see the results and play with the available metrics.
 
-![Prometheus metric types](/posts/grafana/prometheus/prometheus-metric-types-788x163.webp)
+![Prometheus metric types](https://calabruix.es/posts/grafana/prometheus/prometheus-metric-types-788x163.webp)
 
 ## Alternative metric models
 

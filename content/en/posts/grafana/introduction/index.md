@@ -36,7 +36,7 @@ The above-mentioned tools can be used to monitor a myriad of applications and sy
 
 As a reference, the following diagram partially illustrates the example scenario we want to monitor:
 
-![Application to monitor](/posts/grafana/introduction/example-application-components.svg)
+![Application to monitor](https://calabruix.es/posts/grafana/introduction/example-application-components.svg)
 
 The solution displayed in this diagram neither intends to be complete nor optimal, but rather illustrate a simple-enough case scenario for this article. As you may have figured out already, there are no work queues, background processes, external APIs being consumed, high availability of data storages, etcetera.
 
@@ -110,7 +110,7 @@ Similar to how Prometheus uses exporters to collect metrics, Promtail serves as 
 
 As a reference, the following diagram partially illustrates the Grafana ecosystem:
 
-![Grafana installation](/posts/grafana/introduction/grafana-toolset.svg)
+![Grafana installation](https://calabruix.es/posts/grafana/introduction/grafana-toolset.svg)
 
 ## Grafana Alerting
 

@@ -194,7 +194,7 @@ prometheus_http_requests_total{handler="/api/v1/query"} @ 1743493844
 
 We can see this output on the `Table` tab of the Prometheus web UI.
 
-![Prometheus HTTP requests](/posts/grafana/promql/prometheus-instant-query-example_hu_9e55de01b984e91b.webp)
+![Prometheus HTTP requests](https://calabruix.es/posts/grafana/promql/prometheus-instant-query-example_hu_9e55de01b984e91b.webp)
 
 ### Range queries
 
@@ -219,7 +219,7 @@ prometheus_http_requests_total{handler="/api/v1/query"} [1h]
 
 We can see this output on the `Graph` tab of the Prometheus web UI (resolution is set to `60s`):
 
-![Prometheus HTTP requests](/posts/grafana/promql/prometheus-range-query-example_hu_570e49572df8a1a3.webp)
+![Prometheus HTTP requests](https://calabruix.es/posts/grafana/promql/prometheus-range-query-example_hu_570e49572df8a1a3.webp)
 
 ## Selectors vs queries
 

@@ -92,7 +92,7 @@ However, as with any optimisation, the effectiveness of using 8K+ blocks ultimat
 
 We are mostly interested in historical I/O stats, not real time. And because we have different layers involved, we need to measure at each level.
 
-![I/O layers](/posts/proxmox/pve/nfs/block-sizes/proxmox-vm-io-layers.svg)
+![I/O layers](https://calabruix.es/posts/proxmox/pve/nfs/block-sizes/proxmox-vm-io-layers.svg)
 
 ### At the host level
 
