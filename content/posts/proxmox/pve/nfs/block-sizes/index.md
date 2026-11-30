@@ -1,8 +1,11 @@
 +++
+series = ["NFS"]
+series_order = 3
+summary = "Get I/O statistics and decide the most convenient block size for your NFS server on a VM on Proxmox"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve", "Nfs", "Zfs", "Vm"]
 weight = 7
-featuredImage = "https://calabruix.es/posts/proxmox/pve/nfs/block-sizes/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/nfs/block-sizes/featured.webp"
 title = "Aligning block sizes of VM disks on Proxmox"
 date = 2025-07-19
 lastmod = 2025-08-03

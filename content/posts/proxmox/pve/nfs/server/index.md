@@ -1,8 +1,11 @@
 +++
+series = ["NFS"]
+series_order = 1
+summary = "Install, configure and optimise an NFS server in a VM on a Proxmox cluster using ZFS"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve", "Nfs", "Zfs", "Vm"]
 weight = 1
-featuredImage = "https://calabruix.es/posts/proxmox/pve/nfs/server/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/nfs/server/featured.webp"
 title = "NFS server on a Proxmox VM"
 date = 2025-07-17
 lastmod = 2025-08-13

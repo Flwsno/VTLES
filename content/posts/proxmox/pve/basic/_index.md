@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/posts/proxmox/pve/basic/featured.webp"
 summary = "Plan, install and configure Proxmox VE clusters using dedicated servers"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve"]

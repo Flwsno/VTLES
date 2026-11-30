@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 6
+summary = "Reptes de la persistència en entorns distribuïts, volums locals i estratègies per a serveis amb estat"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm"]
 weight = 29
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/persistencia/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/persistencia/featured.webp"
 title = "Persistència de dades a Swarm"
 date = 2026-01-31
 description = "Reptes de la persistència en entorns distribuïts, volums locals i estratègies per a serveis amb estat"

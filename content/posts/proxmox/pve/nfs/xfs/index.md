@@ -1,8 +1,11 @@
 +++
+series = ["NFS"]
+series_order = 4
+summary = "Explore the benefits of using XFS on a Proxmox VM when attempting to align block sizes of I/O layers"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve", "Nfs", "Xfs", "Vm"]
 weight = 10
-featuredImage = "https://calabruix.es/posts/proxmox/pve/nfs/xfs/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/nfs/xfs/featured.webp"
 title = "Larger block sizes with XFS on a Proxmox VM"
 date = 2025-08-12
 lastmod = 2025-08-13

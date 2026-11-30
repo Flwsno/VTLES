@@ -1,8 +1,11 @@
 +++
+series = ["Scripting"]
+series_order = 5
+summary = "Decisions amb if, elif, else i match-case per controlar el flux dels programes"
 categories = ["Ensenyament"]
 tags = ["Python", "Scripting"]
 weight = 22
-featuredImage = "https://calabruix.es/ca/posts/scripting/estructures-control/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/scripting/estructures-control/featured.webp"
 title = "Estructures de control"
 date = 2026-04-05
 description = "Decisions amb if, elif, else i match-case per controlar el flux dels programes"

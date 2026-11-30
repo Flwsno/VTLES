@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 13
+summary = "Diagnòstic, depuració, logs centralitzats i monitorització amb Grafana Stack"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm", "Monitoring", "Troubleshooting", "Grafana", "Loki", "Prometheus"]
 weight = 50
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/monitoritzacio-troubleshooting/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/monitoritzacio-troubleshooting/featured.webp"
 title = "Monitorització i troubleshooting"
 date = 2026-03-02
 description = "Diagnòstic, depuració, logs centralitzats i monitorització amb Grafana Stack"

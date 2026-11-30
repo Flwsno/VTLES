@@ -1,8 +1,11 @@
 +++
+series = ["Grafana"]
+series_order = 21
+summary = "Create, manage and respond to alert rules based on metrics and logs from multiple data sources"
 categories = ["Infrastructure"]
 tags = ["Monitoring", "Grafana", "Alerting"]
 weight = 40
-featuredImage = "https://calabruix.es/posts/grafana/alerting/featured.webp"
+featureImage = "https://calabruix.es/posts/grafana/alerting/featured.webp"
 title = "Using Grafana Alerting to detect and notify issues"
 date = 2025-10-28
 description = "Create, manage and respond to alert rules based on metrics and logs from multiple data sources"

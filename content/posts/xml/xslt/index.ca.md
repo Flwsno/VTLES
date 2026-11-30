@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 7
+summary = "Plantilles, expressions XPath, estructures de control i transformació d'XML a HTML."
 categories = ["Ensenyament"]
 tags = ["Xml", "Xslt"]
 weight = 35
-featuredImage = "https://calabruix.es/ca/posts/xml/xslt/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/xslt/featured.webp"
 title = "Transformacions XSLT"
 date = 2026-01-03
 lastmod = 2026-01-11

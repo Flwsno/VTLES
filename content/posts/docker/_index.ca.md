@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/ca/posts/docker/featured.webp"
 summary = "Apunts de classe sobre contenidors Docker: Engine, Compose i Swarm"
 categories = ["Ensenyament"]
 tags = ["Docker", "Engine", "Compose", "Swarm", "Stack"]

@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 8
+summary = "Gestió segura de credencials amb variables d'entorn, fitxers i Docker Secrets"
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose", "Secrets", "Vault", "Security"]
 weight = 36
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/secrets/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/secrets/featured.webp"
 title = "Secrets a Docker Compose"
 date = 2026-06-06
 description = "Gestió segura de credencials amb variables d'entorn, fitxers i Docker Secrets"

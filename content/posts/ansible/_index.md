@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/posts/ansible/featured.webp"
 summary = "Posts related to the open-source suite of software tools that enable infrastructure as code"
 categories = ["Automation"]
 tags = ["Ansible"]

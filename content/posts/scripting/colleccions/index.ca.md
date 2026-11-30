@@ -1,8 +1,11 @@
 +++
+series = ["Scripting"]
+series_order = 3
+summary = "Llistes, tuples, diccionaris i conjunts per organitzar informació amb Python"
 categories = ["Ensenyament"]
 tags = ["Python", "Scripting"]
 weight = 12
-featuredImage = "https://calabruix.es/ca/posts/scripting/colleccions/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/scripting/colleccions/featured.webp"
 title = "Col·leccions de dades"
 date = 2026-04-05
 lastmod = 2026-04-08

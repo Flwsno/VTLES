@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 10
+summary = "Scripts de desplegament, gestió automatitzada de secrets i pipelines de desplegament"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm", "Automation"]
 weight = 44
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/automatitzacio/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/automatitzacio/featured.webp"
 title = "Automatització del desplegament"
 date = 2026-02-28
 description = "Scripts de desplegament, gestió automatitzada de secrets i pipelines de desplegament"

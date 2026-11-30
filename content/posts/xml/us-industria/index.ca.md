@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 9
+summary = "Casos d'ús reals de l'XML: configuració, intercanvi de dades, documents i estàndards sectorials."
 categories = ["Ensenyament"]
 tags = ["Xml"]
 weight = 42
-featuredImage = "https://calabruix.es/ca/posts/xml/us-industria/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/us-industria/featured.webp"
 title = "XML a la indústria"
 date = 2026-01-03
 lastmod = 2026-01-08

@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 1
+summary = "Història i elements fonamentals: etiquetes, atributs, entitats i estructura de documents."
 categories = ["Ensenyament"]
 tags = ["Xml", "Sgml"]
 weight = 5
-featuredImage = "https://calabruix.es/ca/posts/xml/introduccio/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/introduccio/featured.webp"
 title = "Origen i sintaxi de l'XML"
 date = 2026-01-03
 lastmod = 2026-01-08

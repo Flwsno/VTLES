@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 3
+summary = "Atributs especials d'idioma, espais en blanc i URIs base: propòsit i exemples pràctics."
 categories = ["Ensenyament"]
 tags = ["Xml", "Sgml"]
 weight = 15
-featuredImage = "https://calabruix.es/ca/posts/xml/attributs-reservats/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/attributs-reservats/featured.webp"
 title = "Atributs reservats XML"
 date = 2026-01-03
 lastmod = 2026-01-08

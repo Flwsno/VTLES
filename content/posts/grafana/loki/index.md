@@ -1,8 +1,11 @@
 +++
+series = ["Grafana"]
+series_order = 4
+summary = "Install and configure a Loki server to receive and store logs sent with Promtail"
 categories = ["Infrastructure"]
 tags = ["Monitoring", "Grafana", "Loki", "Promtail"]
 weight = 11
-featuredImage = "https://calabruix.es/posts/grafana/loki/featured.webp"
+featureImage = "https://calabruix.es/posts/grafana/loki/featured.webp"
 title = "Storing log data with Loki"
 date = 2024-09-24
 lastmod = 2025-05-25

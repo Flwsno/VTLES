@@ -1,8 +1,11 @@
 +++
+series = ["Docker Engine"]
+series_order = 1
+summary = "Context històric, arquitectura de Docker, comparativa amb màquines virtuals i altres tecnologies de contenidors"
 categories = ["Ensenyament"]
 tags = ["Docker", "Engine", "Containers"]
 weight = 3
-featuredImage = "https://calabruix.es/ca/posts/docker/engine/introduccio/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/engine/introduccio/featured.webp"
 title = "Introducció a Docker"
 date = 2026-03-24
 description = "Context històric, arquitectura de Docker, comparativa amb màquines virtuals i altres tecnologies de contenidors"

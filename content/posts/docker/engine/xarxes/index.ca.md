@@ -1,8 +1,11 @@
 +++
+series = ["Docker Engine"]
+series_order = 6
+summary = "Xarxes Docker: tipus de xarxes, comunicació entre contenidors, DNS intern i aïllament"
 categories = ["Ensenyament"]
 tags = ["Docker", "Engine", "Networking", "Nginx", "Python"]
 weight = 28
-featuredImage = "https://calabruix.es/ca/posts/docker/engine/xarxes/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/engine/xarxes/featured.webp"
 title = "Xarxes Docker"
 date = 2026-04-03
 description = "Xarxes Docker: tipus de xarxes, comunicació entre contenidors, DNS intern i aïllament"

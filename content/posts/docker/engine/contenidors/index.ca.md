@@ -1,8 +1,11 @@
 +++
+series = ["Docker Engine"]
+series_order = 3
+summary = "Execució, configuració, inspecció, logs, interacció i cicle de vida dels contenidors Docker"
 categories = ["Ensenyament"]
 tags = ["Docker", "Engine", "Containers", "Mariadb", "Adminer", "Postgresql"]
 weight = 13
-featuredImage = "https://calabruix.es/ca/posts/docker/engine/contenidors/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/engine/contenidors/featured.webp"
 title = "Gestió de contenidors"
 date = 2026-03-29
 description = "Execució, configuració, inspecció, logs, interacció i cicle de vida dels contenidors Docker"

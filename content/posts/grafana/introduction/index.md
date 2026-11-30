@@ -1,8 +1,11 @@
 +++
+series = ["Grafana"]
+series_order = 1
+summary = "Collect, store and visualise metrics and logs using Grafana, Prometheus and Loki."
 categories = ["Infrastructure"]
 tags = ["Monitoring", "Grafana", "Prometheus", "Loki", "Alerting"]
 weight = 2
-featuredImage = "https://calabruix.es/posts/grafana/introduction/featured.webp"
+featureImage = "https://calabruix.es/posts/grafana/introduction/featured.webp"
 title = "Monitoring your Proxmox cluster with Grafana"
 date = 2024-09-24
 lastmod = 2025-03-15

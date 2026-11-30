@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 5
+summary = "Declaració, prefixos, àmbits i exemple pràctic d'espais de noms en XML amb múltiples vocabularis."
 categories = ["Ensenyament"]
 tags = ["Xml"]
 weight = 25
-featuredImage = "https://calabruix.es/ca/posts/xml/espais-de-noms/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/espais-de-noms/featured.webp"
 title = "Espais de noms a l'XML"
 date = 2026-01-03
 lastmod = 2026-01-11

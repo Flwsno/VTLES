@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 1
+summary = "Què és l'orquestració de contenidors i els conceptes fonamentals de Docker Swarm"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm"]
 weight = 4
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/introduccio/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/introduccio/featured.webp"
 title = "Introducció a Docker Swarm"
 date = 2026-01-27
 description = "Què és l'orquestració de contenidors i els conceptes fonamentals de Docker Swarm"

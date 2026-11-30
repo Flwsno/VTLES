@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 10
+summary = "Avantatges i limitacions: quan és la millor opció i quan convé considerar alternatives."
 categories = ["Ensenyament"]
 tags = ["Xml"]
 weight = 45
-featuredImage = "https://calabruix.es/ca/posts/xml/pros-contres/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/pros-contres/featured.webp"
 title = "Pros i contres de l'XML"
 date = 2026-01-03
 description = "Avantatges i limitacions: quan és la millor opció i quan convé considerar alternatives."

@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 4
+summary = "Esquemes de validació XML: DTD complet, introducció a XSD i exemples pràctics."
 categories = ["Ensenyament"]
 tags = ["Xml", "Dtd", "Xsd", "Schema"]
 weight = 20
-featuredImage = "https://calabruix.es/ca/posts/xml/validacio-documents/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/validacio-documents/featured.webp"
 title = "Validació documents XML"
 date = 2026-01-03
 lastmod = 2026-01-11

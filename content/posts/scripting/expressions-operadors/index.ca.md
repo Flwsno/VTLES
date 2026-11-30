@@ -1,8 +1,11 @@
 +++
+series = ["Scripting"]
+series_order = 4
+summary = "Operadors aritmètics, de comparació, lògics i de pertinença amb Python"
 categories = ["Ensenyament"]
 tags = ["Python", "Scripting"]
 weight = 16
-featuredImage = "https://calabruix.es/ca/posts/scripting/expressions-operadors/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/scripting/expressions-operadors/featured.webp"
 title = "Expressions i operadors"
 date = 2026-04-05
 description = "Operadors aritmètics, de comparació, lògics i de pertinença amb Python"

@@ -1,8 +1,11 @@
 +++
+series = ["PVE7"]
+series_order = 3
+summary = "Installing PVE on Debian 11, configuring the network and setting up Fail2ban"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve"]
 weight = 9
-featuredImage = "https://calabruix.es/posts/proxmox/pve/basic/installation/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/basic/installation/featured.webp"
 title = "Proxmox installation and configuration"
 date = 2023-08-01
 lastmod = 2024-09-21

@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 5
+summary = "Construcció d'imatges personalitzades amb Docker Compose, multi-stage builds i bones pràctiques"
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose"]
 weight = 21
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/build-imatges/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/build-imatges/featured.webp"
 title = "Construcció d'imatges"
 date = 2026-04-19
 description = "Construcció d'imatges personalitzades amb Docker Compose, multi-stage builds i bones pràctiques"

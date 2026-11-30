@@ -1,8 +1,11 @@
 +++
+series = ["Grafana"]
+series_order = 16
+summary = "Collect metric data from the cluster, its nodes and all its guests using PVE Exporter."
 categories = ["Infrastructure"]
 tags = ["Monitoring", "Grafana", "Prometheus", "Proxmox", "Pve"]
 weight = 41
-featuredImage = "https://calabruix.es/posts/grafana/pve-exporter/featured.webp"
+featureImage = "https://calabruix.es/posts/grafana/pve-exporter/featured.webp"
 title = "Gathering cluster-wide metrics with Proxmox VE Exporter"
 date = 2025-10-27
 lastmod = 2025-10-29

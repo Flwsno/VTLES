@@ -1,8 +1,11 @@
 +++
+series = ["Scripting"]
+series_order = 2
+summary = "Variables, tipus bàsics, conversions, f-strings i entrada de dades amb Python"
 categories = ["Ensenyament"]
 tags = ["Python", "Scripting"]
 weight = 6
-featuredImage = "https://calabruix.es/ca/posts/scripting/variables-tipus-dades/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/scripting/variables-tipus-dades/featured.webp"
 title = "Variables i tipus de dades"
 date = 2026-04-05
 description = "Variables, tipus bàsics, conversions, f-strings i entrada de dades amb Python"

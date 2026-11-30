@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 11
+summary = "Història de JSON, comparativa amb XML i anàlisi d'avantatges, limitacions i casos d'ús."
 categories = ["Ensenyament"]
 tags = ["Xml", "Json"]
 weight = 47
-featuredImage = "https://calabruix.es/ca/posts/xml/comparativa-amb-json/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/comparativa-amb-json/featured.webp"
 title = "Origen de JSON i comparativa amb XML"
 date = 2026-01-03
 lastmod = 2026-01-09

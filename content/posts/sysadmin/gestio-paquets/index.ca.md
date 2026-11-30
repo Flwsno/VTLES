@@ -1,8 +1,9 @@
 +++
+summary = "Les diferents maneres d'afegir programari a un sistema Debian o Ubuntu"
 categories = ["Ensenyament"]
 tags = ["Sysadmin", "Debian", "Ubuntu", "Apt", "Bash"]
 weight = 54
-featuredImage = "https://calabruix.es/ca/posts/sysadmin/gestio-paquets/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/sysadmin/gestio-paquets/featured.webp"
 title = "Gestió de paquets i instal·lació de programari a Debian i Ubuntu"
 date = 2026-11-09
 lastmod = 2026-11-10

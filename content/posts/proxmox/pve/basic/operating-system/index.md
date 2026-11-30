@@ -1,8 +1,11 @@
 +++
+series = ["PVE7"]
+series_order = 2
+summary = "Install and configure the Debian OS on a dedicated server using the tools provided by Hetzner"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve"]
 weight = 6
-featuredImage = "https://calabruix.es/posts/proxmox/pve/basic/operating-system/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/basic/operating-system/featured.webp"
 title = "Debian OS installation and configuration on Hetzner"
 date = 2023-08-01
 lastmod = 2026-01-13

@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 4
+summary = "Gestió de volums Docker Compose, persistència de dades, bind mounts, còpies de seguretat i restauració"
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose"]
 weight = 17
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/volums/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/volums/featured.webp"
 title = "Volums i persistència"
 date = 2026-04-04
 description = "Gestió de volums Docker Compose, persistència de dades, bind mounts, còpies de seguretat i restauració"

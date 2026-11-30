@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/posts/tooling/featured.webp"
 summary = "Console tools and utilities used on DevOps with Linux"
 categories = ["Infrastructure"]
 tags = ["Tooling"]

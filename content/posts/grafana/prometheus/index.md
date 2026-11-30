@@ -1,8 +1,11 @@
 +++
+series = ["Grafana"]
+series_order = 2
+summary = "Collect and store metric data using Prometheus."
 categories = ["Infrastructure"]
 tags = ["Monitoring", "Grafana", "Prometheus"]
 weight = 5
-featuredImage = "https://calabruix.es/posts/grafana/prometheus/featured.webp"
+featureImage = "https://calabruix.es/posts/grafana/prometheus/featured.webp"
 title = "Storing metric data with Prometheus"
 date = 2024-09-24
 lastmod = 2025-11-19

@@ -1,8 +1,9 @@
 +++
+summary = "Comandes de terminal per autoavaluar la pràctica del catàleg de videojocs."
 categories = ["Ensenyament"]
 tags = ["Xml", "Xslt", "Dtd", "Xsd", "Css", "Schema", "Html", "Practica", "Autoavaluacio"]
 weight = 74
-featuredImage = "https://calabruix.es/ca/posts/xml/practica-xml/autoavaluacio/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/practica-xml/autoavaluacio/featured.webp"
 title = "Autoavaluació del catàleg de videojocs en XML"
 date = 2026-01-11
 lastmod = 2026-02-26

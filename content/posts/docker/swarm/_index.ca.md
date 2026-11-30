@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/featured.webp"
 summary = "Orquestració de contenidors en clústers amb Docker Swarm"
 categories = ["Ensenyament", "Virtualització"]
 tags = ["Docker", "Swarm"]

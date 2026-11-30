@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 6
+summary = "Configuració de healthchecks, gestió de dependències entre serveis i polítiques de reinici amb Docker Compose."
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose", "N8n", "Healthchecks", "Dependencies"]
 weight = 26
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/healthchecks-dependencies/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/healthchecks-dependencies/featured.webp"
 title = "Healthchecks i dependències"
 date = 2026-04-23
 description = "Configuració de healthchecks, gestió de dependències entre serveis i polítiques de reinici amb Docker Compose."

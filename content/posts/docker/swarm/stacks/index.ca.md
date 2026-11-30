@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 7
+summary = "Desplegament d'aplicacions multi-servei amb Docker Stack i fitxers Compose"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm", "Stack", "Compose"]
 weight = 34
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/stacks/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/stacks/featured.webp"
 title = "De Compose a Swarm amb Stacks"
 date = 2026-01-31
 lastmod = 2026-04-23

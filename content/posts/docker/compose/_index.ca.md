@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/ca/posts/docker/compose/featured.webp"
 summary = "Gestió d’aplicacions multi-contenidor amb Docker Compose"
 categories = ["Ensenyament", "Virtualització"]
 tags = ["Docker", "Compose"]

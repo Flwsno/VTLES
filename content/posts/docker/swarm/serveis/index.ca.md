@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 3
+summary = "Diferència contenidor/servei, creació de serveis, modes de desplegament i gestió de rèpliques"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm"]
 weight = 14
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/serveis/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/serveis/featured.webp"
 title = "Serveis a Docker Swarm"
 date = 2026-01-31
 description = "Diferència contenidor/servei, creació de serveis, modes de desplegament i gestió de rèpliques"

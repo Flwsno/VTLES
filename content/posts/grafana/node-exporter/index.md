@@ -1,8 +1,11 @@
 +++
+series = ["Grafana"]
+series_order = 11
+summary = "Collect system and hardware metric data as using Prometheus Node Exporter"
 categories = ["Infrastructure"]
 tags = ["Monitoring", "Grafana", "Prometheus"]
 weight = 39
-featuredImage = "https://calabruix.es/posts/grafana/node-exporter/featured.webp"
+featureImage = "https://calabruix.es/posts/grafana/node-exporter/featured.webp"
 title = "Gathering system and hardware metrics with Node Exporter"
 date = 2025-11-18
 lastmod = 2025-11-19

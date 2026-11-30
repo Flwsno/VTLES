@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 10
+summary = "Desplegament complet d'una aplicació web amb proxy invers, API, base de dades, cache i cues de missatges"
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose", "Assignment"]
 weight = 43
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/practica/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/practica/featured.webp"
 title = "Pràctica final de desplegament"
 date = 2026-06-11
 lastmod = 2026-06-13

@@ -1,8 +1,9 @@
 +++
+summary = "Provisioning Debian VMs on Proxmox using cloud-init, cloud images and Ansible"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve", "Cloud-Init", "Vm", "Ansible"]
 weight = 57
-featuredImage = "https://calabruix.es/posts/proxmox/pve/cloud-init/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/cloud-init/featured.webp"
 title = "Provisioning VMs on Proxmox using Cloud-Init and Ansible"
 date = 2025-08-03
 lastmod = 2025-10-20

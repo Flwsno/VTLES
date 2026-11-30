@@ -1,8 +1,11 @@
 +++
+series = ["Scripting"]
+series_order = 1
+summary = "Primers passos amb Python: què és un algorisme, instal·lació, l'intèrpret interactiu, primer script i permisos d'execució"
 categories = ["Ensenyament"]
 tags = ["Python", "Scripting"]
 weight = 2
-featuredImage = "https://calabruix.es/ca/posts/scripting/introduccio-algorismes/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/scripting/introduccio-algorismes/featured.webp"
 title = "Introducció a Python i algorismes"
 date = 2026-04-04
 lastmod = 2026-04-14

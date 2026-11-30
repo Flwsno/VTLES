@@ -1,8 +1,9 @@
 +++
+summary = "Install and configure the Hugo site generator with the Blowfish theme for your blog website."
 categories = ["Frameworks"]
 tags = ["Hugo", "Blowfish"]
 weight = 114
-featuredImage = "https://calabruix.es/posts/hugo/blog-with-blowfish/featured.webp"
+featureImage = "https://calabruix.es/posts/hugo/blog-with-blowfish/featured.webp"
 title = "Build your blog using Hugo and Blowfish"
 date = 2024-09-05
 lastmod = 2026-10-08

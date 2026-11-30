@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 12
+summary = "Conversió XML a JSON, validació amb JSON Schema i eines de feina de terminal Linux i enn línia."
 categories = ["Ensenyament"]
 tags = ["Xml", "Json", "Schema"]
 weight = 49
-featuredImage = "https://calabruix.es/ca/posts/xml/json-schema/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/json-schema/featured.webp"
 title = "Equivalències entre JSON i XML i JSON Schema"
 date = 2026-01-03
 lastmod = 2026-01-09

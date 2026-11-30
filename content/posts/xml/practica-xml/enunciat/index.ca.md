@@ -1,8 +1,9 @@
 +++
+summary = "Enunciat de la pràctica on l'alumnat crea un catàleg de videojocs utilitzant l'ecosistema XML."
 categories = ["Ensenyament"]
 tags = ["Xml", "Xslt", "Dtd", "Xsd", "Css", "Schema", "Html", "Practica", "Enunciat"]
 weight = 77
-featuredImage = "https://calabruix.es/ca/posts/xml/practica-xml/enunciat/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/practica-xml/enunciat/featured.webp"
 title = "Enunciat del catàleg de videojocs en XML"
 date = 2026-01-11
 description = "Enunciat de la pràctica on l'alumnat crea un catàleg de videojocs utilitzant l'ecosistema XML."

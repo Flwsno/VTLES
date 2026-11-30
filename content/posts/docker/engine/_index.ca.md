@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/ca/posts/docker/engine/featured.webp"
 summary = "Fonaments de Docker: instal·lació, contenidors, imatges, volums i xarxes"
 categories = ["Ensenyament", "Virtualització"]
 tags = ["Docker", "Engine"]

@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 2
+summary = "XML complet d'un curs de formació professional amb alumnes i assignatures"
 categories = ["Ensenyament"]
 tags = ["Xml"]
 weight = 10
-featuredImage = "https://calabruix.es/ca/posts/xml/exemple/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/exemple/featured.webp"
 title = "Document XML d'exemple"
 date = 2026-01-03
 lastmod = 2026-01-15

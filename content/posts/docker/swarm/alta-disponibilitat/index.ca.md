@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 12
+summary = "Múltiples managers, xifratge de xarxes, backups i consideracions per a entorns de producció"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm", "Production", "High-Availability", "Backup"]
 weight = 48
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/alta-disponibilitat/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/alta-disponibilitat/featured.webp"
 title = "Alta disponibilitat i producció"
 date = 2026-03-02
 description = "Múltiples managers, xifratge de xarxes, backups i consideracions per a entorns de producció"

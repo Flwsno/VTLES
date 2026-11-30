@@ -1,8 +1,9 @@
 +++
+summary = "fif turns fzf, ripgrep and bat into a single fuzzy search-inside-files tool with an instant, highlighted preview of every match."
 categories = ["Infrastructure"]
 tags = ["Terminal", "Shell"]
 weight = 19
-featuredImage = "https://calabruix.es/posts/tooling/fif/featured.webp"
+featureImage = "https://calabruix.es/posts/tooling/fif/featured.webp"
 title = "Find in text files using fuzzy search with fif"
 date = 2026-09-04
 lastmod = 2026-10-12

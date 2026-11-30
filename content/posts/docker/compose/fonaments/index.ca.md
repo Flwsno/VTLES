@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 1
+summary = "Introducció, estructura del fitxer de configuració, definició de serveis, comandes del cicle de vida i convencions de noms"
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose"]
 weight = 1
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/fonaments/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/fonaments/featured.webp"
 title = "Fonaments de Docker Compose"
 date = 2026-04-04
 description = "Introducció, estructura del fitxer de configuració, definició de serveis, comandes del cicle de vida i convencions de noms"

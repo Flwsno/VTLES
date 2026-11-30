@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 3
+summary = "Configuració de xarxes Docker Compose, aïllament frontend/backend, resolució DNS i comunicació entre serveis"
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose"]
 weight = 11
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/xarxes/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/xarxes/featured.webp"
 title = "Xarxes i comunicació"
 date = 2026-04-14
 description = "Configuració de xarxes Docker Compose, aïllament frontend/backend, resolució DNS i comunicació entre serveis"

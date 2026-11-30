@@ -1,8 +1,11 @@
 +++
+series = ["Docker Engine"]
+series_order = 2
+summary = "Instal·lació de Docker a Debian/Ubuntu, primers comandaments i gestió bàsica d'imatges"
 categories = ["Ensenyament"]
 tags = ["Docker", "Engine", "Containers"]
 weight = 8
-featuredImage = "https://calabruix.es/ca/posts/docker/engine/installacio/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/engine/installacio/featured.webp"
 title = "Instal·lació de Docker i primers passos"
 date = 2026-03-25
 description = "Instal·lació de Docker a Debian/Ubuntu, primers comandaments i gestió bàsica d'imatges"

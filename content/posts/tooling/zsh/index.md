@@ -1,8 +1,9 @@
 +++
+summary = "How to configure the Z shell with Oh My Zsh, fzf, deja, Starship, and zsh-patina on Linux."
 categories = ["Infrastructure"]
 tags = ["Terminal", "Shell"]
 weight = 20
-featuredImage = "https://calabruix.es/posts/tooling/zsh/featured.webp"
+featureImage = "https://calabruix.es/posts/tooling/zsh/featured.webp"
 title = "Configuring Zsh on a new laptop for DevOps"
 date = 2026-07-07
 lastmod = 2026-10-12

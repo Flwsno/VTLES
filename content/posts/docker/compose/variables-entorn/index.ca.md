@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 2
+summary = "Gestió de la configuració amb variables d'entorn, fitxers .env, directiva env_file i bones pràctiques de seguretat"
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose"]
 weight = 7
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/variables-entorn/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/variables-entorn/featured.webp"
 title = "Variables d'entorn i configuració"
 date = 2026-04-04
 lastmod = 2026-04-18

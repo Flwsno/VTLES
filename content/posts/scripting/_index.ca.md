@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/ca/posts/scripting/featured.webp"
 summary = "Fonaments de programació i scripting amb Python orientat a l’administració de sistemes"
 categories = ["Ensenyament"]
 tags = ["Python", "Scripting"]

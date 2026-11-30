@@ -1,8 +1,11 @@
 +++
+series = ["Docker Engine"]
+series_order = 7
+summary = "Gestió de projectes multi-contenidor amb Docker Compose: del problema a la solució"
 categories = ["Ensenyament"]
 tags = ["Docker", "Engine", "Compose", "Php", "Mariadb", "Redis"]
 weight = 33
-featuredImage = "https://calabruix.es/ca/posts/docker/engine/multicontenidor/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/engine/multicontenidor/featured.webp"
 title = "Projectes multi-contenidor"
 date = 2026-04-04
 description = "Gestió de projectes multi-contenidor amb Docker Compose: del problema a la solució"

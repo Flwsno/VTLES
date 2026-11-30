@@ -1,8 +1,9 @@
 +++
+summary = "Crea un website de documentació tècnica professional amb Hugo i el tema Hextra, sense dependències externes ni eines addicionals."
 categories = ["Ensenyament"]
 tags = ["Hugo", "Hextra", "Docs", "Ssg"]
 weight = 61
-featuredImage = "https://calabruix.es/ca/posts/hugo/docs-amb-hextra/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/hugo/docs-amb-hextra/featured.webp"
 title = "Documentació tècnica amb Hugo i Hextra"
 date = 2026-04-21
 lastmod = 2026-04-30

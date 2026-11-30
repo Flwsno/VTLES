@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/posts/proxmox/featured.webp"
 summary = "Learn to install, configure and operate Proxmox solutions in your IT infrastructure"
 categories = ["Infrastructure"]
 tags = ["Proxmox", "Pve", "Pbs", "Pmg"]

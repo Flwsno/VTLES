@@ -1,8 +1,11 @@
 +++
+series = ["Scripting"]
+series_order = 6
+summary = "Repetició de codi amb for i while, range, enumerate, zip i comprensions de llista"
 categories = ["Ensenyament"]
 tags = ["Python", "Scripting"]
 weight = 27
-featuredImage = "https://calabruix.es/ca/posts/scripting/bucles/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/scripting/bucles/featured.webp"
 title = "Bucles"
 date = 2026-04-05
 description = "Repetició de codi amb for i while, range, enumerate, zip i comprensions de llista"

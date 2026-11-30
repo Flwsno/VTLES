@@ -7,4 +7,11 @@ title = "Calabruix"
   displayName = "CA"
   isoCode = "ca"
   rtl = false
-  dateFormat = "2 de January de 2006"
+  # Hugo already renders Catalan month names with the preposition ("de març"),
+  # so the layout must not add another "de" after the day.
+  dateFormat = "2 January de 2006"
+
+[params.author]
+  name = "Jaume Sabater"
+  headline = "Ubi sapientas ibi libertas"
+  bio = "CTO i enginyer de sistemes"

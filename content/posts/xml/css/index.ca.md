@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 6
+summary = "Estilització de documents XML amb CSS: enllaç, selectors i exemple pràctic complet."
 categories = ["Ensenyament"]
 tags = ["Xml", "Css"]
 weight = 30
-featuredImage = "https://calabruix.es/ca/posts/xml/css/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/css/featured.webp"
 title = "Visualització amb CSS"
 date = 2026-01-03
 lastmod = 2026-01-11

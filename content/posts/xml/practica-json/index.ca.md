@@ -1,8 +1,11 @@
 +++
+series = ["XML"]
+series_order = 14
+summary = "Creació d'un catàleg de productes esportius en JSON amb validació d'esquemes i consultes amb jq."
 categories = ["Ensenyament"]
 tags = ["Xml", "Json", "Schema"]
 weight = 51
-featuredImage = "https://calabruix.es/ca/posts/xml/practica-json/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/xml/practica-json/featured.webp"
 title = "Pràctica lliurable: Botiga d'esports en JSON"
 date = 2026-03-11
 lastmod = 2026-05-05

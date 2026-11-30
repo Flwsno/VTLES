@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 8
+summary = "Gestió segura de configuració i credencials amb Docker Configs i Docker Secrets"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm", "Secrets", "Config"]
 weight = 38
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/configuracio-secrets/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/configuracio-secrets/featured.webp"
 title = "Configuració i secrets a Docker Swarm"
 date = 2026-02-11
 lastmod = 2026-04-12

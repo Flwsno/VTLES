@@ -1,8 +1,11 @@
 +++
+series = ["PVE7"]
+series_order = 5
+summary = "Add nodes by following a set of well-defined steps that prevent human errors"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve"]
 weight = 13
-featuredImage = "https://calabruix.es/posts/proxmox/pve/basic/adding-nodes/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/basic/adding-nodes/featured.webp"
 title = "Adding nodes to a Proxmox cluster"
 date = 2023-08-01
 lastmod = 2024-09-21

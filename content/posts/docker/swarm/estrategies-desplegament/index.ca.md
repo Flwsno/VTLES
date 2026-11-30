@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 11
+summary = "Rolling updates, desplegaments Blue-Green, rollback i gestió de fallades"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm", "Deployment", "Blue-Green", "Rollback"]
 weight = 46
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/estrategies-desplegament/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/estrategies-desplegament/featured.webp"
 title = "Estratègies de desplegament avançades"
 date = 2026-03-01
 description = "Rolling updates, desplegaments Blue-Green, rollback i gestió de fallades"

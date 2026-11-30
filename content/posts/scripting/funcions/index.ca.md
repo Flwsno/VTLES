@@ -1,8 +1,11 @@
 +++
+series = ["Scripting"]
+series_order = 7
+summary = "Definició de funcions, paràmetres, retorn de valors i documentació amb docstrings"
 categories = ["Ensenyament"]
 tags = ["Python", "Scripting"]
 weight = 32
-featuredImage = "https://calabruix.es/ca/posts/scripting/funcions/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/scripting/funcions/featured.webp"
 title = "Funcions"
 date = 2026-04-05
 description = "Definició de funcions, paràmetres, retorn de valors i documentació amb docstrings"

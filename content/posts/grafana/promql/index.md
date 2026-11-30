@@ -1,8 +1,11 @@
 +++
+series = ["Grafana"]
+series_order = 3
+summary = "Use the Prometheus Query Language to query the Prometheus database."
 categories = ["Infrastructure"]
 tags = ["Monitoring", "Grafana", "Prometheus"]
 weight = 8
-featuredImage = "https://calabruix.es/posts/grafana/promql/featured.webp"
+featureImage = "https://calabruix.es/posts/grafana/promql/featured.webp"
 title = "Retrieving metrics from Prometheus using PromQL"
 date = 2024-09-24
 lastmod = 2025-04-09

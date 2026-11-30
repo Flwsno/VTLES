@@ -1,8 +1,11 @@
 +++
+series = ["Docker Engine"]
+series_order = 4
+summary = "Persistència de dades amb volums Docker, bind mounts i gestió del cicle de vida de les dades"
 categories = ["Ensenyament"]
 tags = ["Docker", "Engine", "Containers", "Mongodb", "Valkey"]
 weight = 18
-featuredImage = "https://calabruix.es/ca/posts/docker/engine/volums/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/engine/volums/featured.webp"
 title = "Volums i persistència"
 date = 2026-04-02
 description = "Persistència de dades amb volums Docker, bind mounts i gestió del cicle de vida de les dades"

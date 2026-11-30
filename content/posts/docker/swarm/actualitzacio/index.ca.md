@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 4
+summary = "Rolling updates, rollback, gestió de fallades i actualitzacions sense downtime"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm"]
 weight = 19
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/actualitzacio/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/actualitzacio/featured.webp"
 title = "Actualització i manteniment de serveis"
 date = 2026-01-31
 description = "Rolling updates, rollback, gestió de fallades i actualitzacions sense downtime"

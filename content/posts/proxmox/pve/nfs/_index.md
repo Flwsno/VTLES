@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/posts/proxmox/pve/nfs/featured.webp"
 summary = "Set up an NFS server on Proxmox VE and optimise for performance"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve", "Nfs", "Zfs"]

@@ -1,8 +1,11 @@
 +++
+series = ["Scripting"]
+series_order = 8
+summary = "PEP 8, gestió d'errors amb try/except, logging i eines d'anàlisi de codi"
 categories = ["Ensenyament"]
 tags = ["Python", "Scripting"]
 weight = 37
-featuredImage = "https://calabruix.es/ca/posts/scripting/bones-practiques/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/scripting/bones-practiques/featured.webp"
 title = "Bones pràctiques i depuració"
 date = 2026-04-05
 description = "PEP 8, gestió d'errors amb try/except, logging i eines d'anàlisi de codi"

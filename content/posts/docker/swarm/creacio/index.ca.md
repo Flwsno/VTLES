@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 2
+summary = "Com inicialitzar un clúster Docker Swarm, afegir nodes i gestionar-los"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm"]
 weight = 9
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/creacio/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/creacio/featured.webp"
 title = "Creació i gestió d'un clúster Docker Swarm"
 date = 2026-01-31
 description = "Com inicialitzar un clúster Docker Swarm, afegir nodes i gestionar-los"

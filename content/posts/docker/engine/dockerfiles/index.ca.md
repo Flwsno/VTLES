@@ -1,8 +1,11 @@
 +++
+series = ["Docker Engine"]
+series_order = 5
+summary = "Creació d'imatges personalitzades amb Dockerfile, instruccions, optimització i multi-stage builds"
 categories = ["Ensenyament"]
 tags = ["Docker", "Engine", "Dockerfile", "Containers", "Python", "Django"]
 weight = 23
-featuredImage = "https://calabruix.es/ca/posts/docker/engine/dockerfiles/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/engine/dockerfiles/featured.webp"
 title = "Dockerfiles i construcció d'imatges"
 date = 2026-03-31
 description = "Creació d'imatges personalitzades amb Dockerfile, instruccions, optimització i multi-stage builds"

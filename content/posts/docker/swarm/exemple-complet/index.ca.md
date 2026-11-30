@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 9
+summary = "Cas pràctic complet: desplegament d'una aplicació Django amb Traefik, PostgreSQL, Redis i Celery"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm", "Django", "Traefik", "Celery", "Postgresql", "Redis"]
 weight = 41
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/exemple-complet/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/exemple-complet/featured.webp"
 title = "Desplegament d'una aplicació Django amb Swarm"
 date = 2026-02-11
 lastmod = 2026-02-28

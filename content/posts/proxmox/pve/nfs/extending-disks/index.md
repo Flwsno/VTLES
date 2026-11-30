@@ -1,8 +1,11 @@
 +++
+series = ["NFS"]
+series_order = 2
+summary = "Extend the virtual disks and ZVOLs of your VM running an NFS server without data loss"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve", "Nfs", "Zfs", "Vm"]
 weight = 4
-featuredImage = "https://calabruix.es/posts/proxmox/pve/nfs/extending-disks/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/nfs/extending-disks/featured.webp"
 title = "Extend virtual disks and ZVOLs on Proxmox"
 date = 2025-07-19
 lastmod = 2026-05-05

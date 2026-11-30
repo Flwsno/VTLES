@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 5
+summary = "Xarxes overlay, descobriment de serveis, balanceig de càrrega i routing mesh"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm"]
 weight = 24
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/xarxes/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/xarxes/featured.webp"
 title = "Xarxes a Docker Swarm"
 date = 2026-01-31
 lastmod = 2026-04-23

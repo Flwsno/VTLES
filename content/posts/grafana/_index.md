@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/posts/grafana/featured.webp"
 summary = "Learn to install, configure and operate Grafana solutions in your Proxmox infrastructure"
 categories = ["Monitoring"]
 tags = ["Grafana", "Prometheus", "Loki", "Alerting", "Proxmox"]

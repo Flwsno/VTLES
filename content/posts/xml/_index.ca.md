@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/ca/posts/xml/featured.webp"
 summary = "Guia completa d’XML, des dels fonaments fins a les transformacions, comparativa amb JSON i exercicis"
 categories = ["Ensenyament"]
 tags = ["Xml", "Json", "Sgml", "Xslt", "Dtd", "Xsd", "Css", "Schema"]

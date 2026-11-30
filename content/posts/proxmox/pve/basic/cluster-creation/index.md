@@ -1,8 +1,11 @@
 +++
+series = ["PVE7"]
+series_order = 4
+summary = "Turning your single PVE server into a one-node cluster and configuring the firewall"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve"]
 weight = 12
-featuredImage = "https://calabruix.es/posts/proxmox/pve/basic/cluster-creation/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/basic/cluster-creation/featured.webp"
 title = "Creating the Proxmox cluster"
 date = 2023-08-01
 lastmod = 2024-09-21

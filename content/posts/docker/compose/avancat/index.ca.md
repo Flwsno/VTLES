@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 9
+summary = "Tècniques avançades de Docker Compose: escalat, límits de recursos, logging, extensions YAML, contenidors d'inicialització i integració amb Traefik."
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose", "Advanced", "Traefik", "Scaling"]
 weight = 40
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/avancat/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/avancat/featured.webp"
 title = "Tècniques avançades"
 date = 2026-06-06
 description = "Tècniques avançades de Docker Compose: escalat, límits de recursos, logging, extensions YAML, contenidors d'inicialització i integració amb Traefik."

@@ -1,8 +1,11 @@
 +++
+series = ["PVE7"]
+series_order = 1
+summary = "Plan, install and configure your first Proxmox cluster using dedicated servers at Hetzner"
 categories = ["Virtualisation"]
 tags = ["Proxmox", "Pve"]
 weight = 3
-featuredImage = "https://calabruix.es/posts/proxmox/pve/basic/introduction/featured.webp"
+featureImage = "https://calabruix.es/posts/proxmox/pve/basic/introduction/featured.webp"
 title = "Entry level Proxmox 7 cluster at Hetzner"
 date = 2023-08-01
 lastmod = 2024-09-21

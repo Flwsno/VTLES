@@ -1,8 +1,11 @@
 +++
+series = ["Grafana"]
+series_order = 10
+summary = "Collect process metric data as using Prometheus Process Exporter"
 categories = ["Infrastructure"]
 tags = ["Monitoring", "Grafana", "Prometheus"]
 weight = 38
-featuredImage = "https://calabruix.es/posts/grafana/process-exporter/featured.webp"
+featureImage = "https://calabruix.es/posts/grafana/process-exporter/featured.webp"
 title = "Gathering process metrics with Process Exporter"
 date = 2025-11-18
 lastmod = 2025-11-19

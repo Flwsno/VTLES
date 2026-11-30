@@ -1,8 +1,11 @@
 +++
+series = ["Docker Compose"]
+series_order = 7
+summary = "Gestió de perfils per activar serveis selectivament i configuració de múltiples entorns amb Docker Compose."
 categories = ["Ensenyament"]
 tags = ["Docker", "Compose", "Profiles", "Environments"]
 weight = 31
-featuredImage = "https://calabruix.es/ca/posts/docker/compose/perfils-entorns/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/compose/perfils-entorns/featured.webp"
 title = "Perfils i entorns"
 date = 2026-05-07
 description = "Gestió de perfils per activar serveis selectivament i configuració de múltiples entorns amb Docker Compose."

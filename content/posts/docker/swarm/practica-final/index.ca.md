@@ -1,8 +1,11 @@
 +++
+series = ["Docker Swarm"]
+series_order = 14
+summary = "Exercici integrador: desplegament complet d'una aplicació Django en un clúster Docker Swarm"
 categories = ["Ensenyament"]
 tags = ["Docker", "Swarm", "Django", "Traefik", "Practice"]
 weight = 52
-featuredImage = "https://calabruix.es/ca/posts/docker/swarm/practica-final/featured.webp"
+featureImage = "https://calabruix.es/ca/posts/docker/swarm/practica-final/featured.webp"
 title = "Pràctica final de Docker Swarm"
 date = 2026-03-03
 lastmod = 2026-04-23

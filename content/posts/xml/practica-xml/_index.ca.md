@@ -1,4 +1,5 @@
 +++
+featureImage = "https://calabruix.es/ca/posts/xml/practica-xml/featured.webp"
 summary = "Pràctica lliurable d’XML: crea un catàleg de videojocs amb DTD, XSD, namespaces, CSS i XSLT."
 categories = ["Ensenyament"]
 tags = ["Xml", "Xslt", "Dtd", "Xsd", "Css", "Schema", "Html", "Practica"]
