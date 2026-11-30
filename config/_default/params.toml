@@ -114,7 +114,7 @@ fingerprintAlgorithm = "sha512"
   bio = "CTO and systems engineer"
 
   [[author.links]]
-    linkedin = "https://linkedin.com/in/jsabater/"
+    x-twitter = "https://x.com/flwsnocom"
 
   [[author.links]]
     email = "hola@vtles.com"

@@ -1,6 +1,6 @@
 # -- Site configuration --
 baseURL = "https://vtles.com/"
-title = "Calabruix"
+title = "VTLES"
 theme = "blowfish"
 
 defaultContentLanguage = "en"

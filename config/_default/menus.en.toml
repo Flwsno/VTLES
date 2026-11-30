@@ -29,9 +29,9 @@
   weight = 50
 
 [[main]]
-  identifier = "linkedin"
-  pre = "linkedin"
-  url = "https://linkedin.com/in/jsabater/"
+  identifier = "x"
+  pre = "x-twitter"
+  url = "https://x.com/flwsnocom"
   weight = 60
 
 [[main]]
