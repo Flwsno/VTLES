@@ -3,7 +3,7 @@ baseURL = "https://vtles.com/"
 title = "VTLES"
 theme = "blowfish"
 
-defaultContentLanguage = "en"
+defaultContentLanguage = "zh-cn"
 enableRobotsTXT = true
 summaryLength = 30
 enableEmoji = true

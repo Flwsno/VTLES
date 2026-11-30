@@ -1,7 +1,8 @@
 locale = "en"
-label = "English"
-weight = 1
+label = "EN"
+weight = 2
 title = "VTLES"
+contentDir = "content/en"
 
 [params]
   displayName = "EN"
