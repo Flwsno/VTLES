@@ -35,26 +35,39 @@ The site needs the **extended** edition of Hugo (0.146.0 or newer).
 
 ## Deployment
 
-Pushing to `main` triggers `.github/workflows/hugo.yml`, which builds the site and publishes it
-through GitHub Pages. Required one-time repository settings:
+The published site lives on the **`gh-pages`** branch (built output only); `main` holds the sources.
+GitHub Pages is configured to serve `gh-pages` at the root with the custom domain `vtles.com`.
 
-1. **Settings → Pages → Build and deployment → Source: GitHub Actions**
-2. **Settings → Pages → Custom domain:** `vtles.com`
-3. DNS at your domain registrar:
+To publish an update:
 
-   | Type | Name | Value |
-   | --- | --- | --- |
-   | A | `@` | `185.199.108.153` |
-   | A | `@` | `185.199.109.153` |
-   | A | `@` | `185.199.110.153` |
-   | A | `@` | `185.199.111.153` |
-   | AAAA | `@` | `2606:50c0:8000::153` |
-   | AAAA | `@` | `2606:50c0:8001::153` |
-   | AAAA | `@` | `2606:50c0:8002::153` |
-   | AAAA | `@` | `2606:50c0:8003::153` |
-   | CNAME | `www` | `<your-github-username>.github.io` |
+```powershell
+./deploy.ps1                      # or: ./deploy.ps1 -Message "New article"
+```
 
-   Then enable **Enforce HTTPS** in the Pages settings once the certificate is issued.
+The script runs `hugo`, commits the result into the `gh-pages` branch and pushes it. Pages then
+goes live within a minute or two.
+
+Alternative: a GitHub Actions workflow could deploy the same build instead; it is intentionally
+not used here, so that publishing stays a local, explicit step.
+
+### DNS
+
+Point the domain at GitHub Pages at your registrar:
+
+| Type | Name | Value |
+| --- | --- | --- |
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| AAAA | `@` | `2606:50c0:8000::153` |
+| AAAA | `@` | `2606:50c0:8001::153` |
+| AAAA | `@` | `2606:50c0:8002::153` |
+| AAAA | `@` | `2606:50c0:8003::153` |
+| CNAME | `www` | `flwsno.github.io` |
+
+Then enable **Enforce HTTPS** in the Pages settings once the certificate has been issued.
+
 
 ## Customising
 
